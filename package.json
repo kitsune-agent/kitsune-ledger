@@ -1,0 +1,21 @@
+{
+  "name": "kitsune-ledger",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Agent activity ledger & timeline — git log for AI agent sessions",
+  "bin": {
+    "ledger": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "build": "bun build ./src/cli.ts --outdir dist --target bun"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0"
+  },
+  "license": "MIT"
+}
